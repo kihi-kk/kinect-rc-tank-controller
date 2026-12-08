@@ -1,0 +1,26 @@
+# 発表資料（研究室情報・個人名を含むため公開対象外）
+*.pdf
+*.pptx
+
+# 元画像・素材画像（assets/配下のみ公開）
+S__*.jpg
+suitti.png
+リモコン.png
+
+# ビルド成果物・Visual Studio生成物
+x64/
+x86/
+Debug/
+Release/
+.vs/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.suo
+*.user
+
+# OS・エディタ一時ファイル
+.DS_Store
+Thumbs.db
+.vscode/
